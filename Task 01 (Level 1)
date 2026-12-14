@@ -1,0 +1,6 @@
+print('Welcome to Python Number Guesser!')
+n = int(input('Please Enter your Number :'))
+if n % 2 == 0:
+    print('The Number is Even !')
+else :
+    print('The Number is Odd !')
