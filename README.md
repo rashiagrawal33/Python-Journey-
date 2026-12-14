@@ -11,5 +11,3 @@ A personal repository documenting my coding journey from Python basics to bioinf
 * **🟣 LEVEL 5:** Real World Stuff
 * **🟤 LEVEL 6:** Object-Oriented Programming (OOP)
 * **⚫ LEVEL 7:** Bioinformatics Boss Level
-   ```
-
