@@ -11,16 +11,5 @@ A personal repository documenting my coding journey from Python basics to bioinf
 * **🟣 LEVEL 5:** Real World Stuff
 * **🟤 LEVEL 6:** Object-Oriented Programming (OOP)
 * **⚫ LEVEL 7:** Bioinformatics Boss Level
-
-## 🚀 How to Run
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   ```
-
-2. **Run a script:**
-   ```bash
-   python filename.py
    ```
 
