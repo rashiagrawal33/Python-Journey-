@@ -1,0 +1,6 @@
+p = input('Please enter a word of your choice: ').strip().lower()
+
+if p == p[::-1]:
+    print("It's a Palindrome!")
+else:
+    print("It's not a Palindrome :C ...")
