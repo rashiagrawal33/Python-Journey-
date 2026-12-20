@@ -1,0 +1,36 @@
+L1 = []
+total = 0
+
+print("Welcome to Python Grocery Store :")
+print("What would you like to buy? :")
+print("1. Milk - 45.00")
+print("2. Eggs (6 eggs) - 36.00")
+print("3. Butter - 60.00")
+print("4. Apples - 120.00")
+print("5. All-Purpose Flour - 110.00")
+
+while True:
+    choice = int(input("Enter item number (0 to finish): "))
+
+    if choice == 0:
+        break
+    elif choice == 1:
+        L1.append("Milk")
+        total += 45.00
+    elif choice == 2:
+        L1.append("Eggs (6 eggs)")
+        total += 36.00
+    elif choice == 3:
+        L1.append("Butter")
+        total += 60.00
+    elif choice == 4:
+        L1.append("Apples")
+        total += 120.00
+    elif choice == 5:
+        L1.append("All-Purpose Flour")
+        total += 110.00
+    else:
+        print("Invalid choice, try again.")
+
+print("Your cart:", L1)
+print("Total bill:", total)
