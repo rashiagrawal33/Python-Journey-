@@ -1,0 +1,6 @@
+n = input('Please enter a sentence: ').strip().lower()
+words = n.split()
+total = len(words)
+
+print(words)
+print('Your Total Words are:', total)
